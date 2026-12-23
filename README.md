@@ -1,4 +1,4 @@
-### infra, inference, and hardware
+### inference, and hardware
 <!--![Leetcode Stats](https://leetcard.jacoblin.cool/aramesh)
 
 <!--
